@@ -7,7 +7,6 @@ WOS:
   redirect_url_prefix: xxxx
 ### local_env.yml
 rather common setups the same as scholarsarchive, these are special for Easydeposit 2
-# The Repository that ED2 will publish works to
 REPOSITORY_URL: xxxx
 REPOSITORY_SEARCH_URL: xxxx
 REPOSITORY_ADMIN_SET_URL: xxxx
