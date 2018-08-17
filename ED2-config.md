@@ -2,7 +2,7 @@ These two files in shared/config @ED2 server are required with parameters:
 ### settings.yml
 WOS:
   AUTH_CODE: xxxx
-  regular_harvest_timeframe: nweek # default WoS symbolicTimeSpan (last n weeks) for weekly harvests
+  regular_harvest_timeframe: nweek 
   source_url_prefix: xxxx
   redirect_url_prefix: xxxx
 ### local_env.yml
