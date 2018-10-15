@@ -1,5 +1,3 @@
-### Easy Deposit 2 (ED2)
-
 ### What is Easy Deposit 2?
 Easy Deposit 2 (ED2) is a system developed by Oregon State University Libraries and Press (OSULP) to facilitate self deposit of journal articles authored by Oregon State University (OSU) faculty and researchers. OSU authors who are publishing journal articles will receive an invitation email to upload their articles to Easy Deposit 2, then the articles will be processed into ScholarsArchive@OSU and made to researchers worldwide.
 
