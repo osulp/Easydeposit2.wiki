@@ -31,3 +31,5 @@ rather common setups the same as scholarsarchive, these are special for Easydepo
 * OSU_API_DIRECTORY_SEARCH: xxxx
 * OSU_API_CONSUMER_KEY: xxxx
 * OSU_API_CONSUMER_SECRET: xxxx
+### deploy code
+
