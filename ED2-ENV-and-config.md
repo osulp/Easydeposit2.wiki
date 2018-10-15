@@ -12,8 +12,10 @@ DB
 * ED2_DB_USERNAME: 
 * ED2_DB_HOST: 
 * ED2_DB: 
+
 Capistrano deployment log path
 * ED2_DEPLOYED_REVISION_LOG
+
 ScholarsArchive that ED2 will publish works to
 * REPOSITORY_URL: xxxx
 * REPOSITORY_SEARCH_URL: xxxx
@@ -27,16 +29,20 @@ ScholarsArchive that ED2 will publish works to
 * REPOSITORY_PUBLISH_REQUIRES_WORKFLOW_APPROVAL: xxxx
 * REPOSITORY_PUBLISH_RIGHTS_STATEMENT: xxxx
 * REPOSITORY_PUBLISH_RESOURCE_TYPE: xxxx
+
 Redis for background jobs and notifications
 * ED2_REDIS_PORT: '6379'
 * ED2_REDIS_HOST: 127.0.0.1
+
 ED2 Emails
 * ED2_EMAIL_FROM: xxxx
 * ED2_APPLICATION_HOST_NAME: xxxx
+
 Web Of Science Search Terms
 * ED2_WOS_SEARCH_TERMS:
   - Oregon State University
   - Oregon State Univ
+
 OSU API
 * OSU_API_URL: xxxx
 * OSU_API_OAUTH2_TOKEN: xxxx
