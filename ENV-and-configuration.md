@@ -16,7 +16,7 @@ DB:
 Capistrano deployment log path:
 * ED2_DEPLOYED_REVISION_LOG
 
-ScholarsArchive that ED2 will publish works to:
+ScholarsArchive that ED2 will publish works to, REPOSITORY_AUTHENTICATION_TOKEN must be the same between ScholarsArchive and ED2:
 * REPOSITORY_URL: xxxx
 * REPOSITORY_SEARCH_URL: xxxx
 * REPOSITORY_ADMIN_SET_URL: xxxx
