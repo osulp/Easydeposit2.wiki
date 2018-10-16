@@ -1,4 +1,4 @@
-These files in `shared` directory @ED2 server contains all the configurations required for the app.
+These files in `shared` directory @ED2 server contains all the configurations required for ED2.
 ### settings.yml
 WOS:
 *   AUTH_CODE: xxxx
