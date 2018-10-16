@@ -1,4 +1,4 @@
-These two files in shared/config @ED2 server are required with parameters:
+These files in `shared` directory @ED2 server contains all the configurations required for the app.
 ### settings.yml
 WOS:
 *   AUTH_CODE: xxxx
@@ -61,4 +61,5 @@ deploy code:
     * branch: 
     * deploy_to: 
     * host: 
+### harvest.sh
 
