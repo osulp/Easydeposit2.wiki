@@ -6,8 +6,8 @@ ED2 is developed to implement OSU’s Open Access Policy, passed by the OSU Facu
 
 ### How does ED2 work
 The ED2 workflow can be represented by the following processing jobs
-Article harvesting: Performs an asynchronous harvest of articles from Web of Science database by institution search and save records in ED2.
-Fetch contact author emails: Fetch contact email(s) from OSU directory and Web of Science article page.
-Email author: Send out email invitation to contact authors with link to upload article to ED2.
-Publish article: After article uploaded to ED2, the author is expect to deposit the article into ScholarsArchive@OSU by clicking the “Publish” button.
-Deposit acknowledge: Contact authors will receive emails indicates the deposit to ScholarsArchive is successful with link to the article in the repository.
+* Article harvesting: Performs an asynchronous harvest of articles from Web of Science database by institution search and save records in ED2.
+* Fetch contact author emails: Fetch contact email(s) from OSU directory and Web of Science article page.
+* Email author: Send out email invitation to contact authors with link to upload article to ED2.
+* Publish article: After article uploaded to ED2, the author is expect to deposit the article into ScholarsArchive@OSU by clicking the “Publish” button.
+* Deposit acknowledge: Contact authors will receive emails indicates the deposit to ScholarsArchive is successful with link to the article in the repository.
