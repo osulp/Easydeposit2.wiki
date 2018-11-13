@@ -4,7 +4,7 @@ Easy Deposit 2 (ED2) is a system developed by Oregon State University Libraries 
 ### Why OSULP develops Easy Deposit 2
 ED2 is developed to implement OSU’s Open Access Policy, passed by the OSU Faculty Senate in June 2013. OSULP will use ED2 to request faculty articles and deposit them into  ScholarsArchive@OSU, OSU’s institutional repository. 
 
-### How ED2 works
+### How Easy Deposit 2 works
 The ED2 workflow can be represented by the following processing jobs
 * Article harvesting: Performs an asynchronous harvest of articles from Web of Science database by institution search and save records in ED2.
 * Fetch contact author emails: Fetch contact email(s) from OSU directory and Web of Science article page.
